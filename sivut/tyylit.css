@@ -144,13 +144,26 @@ main {
     bottom: 8%; /* Etäisyys kuvan alareunasta */
 }
 
+.poydan-vali {
+    top: 62%;          /* Säädä pöydän jalkojen yläosan mukaan */
+    width: 45%;        /* Rajaa leveyttä pöydän jalkojen väliin */
+    max-width: 520px;
+}
+
+.kuvateksti-rivi {
+    font-size: clamp(1rem, 2.2vw, 1.85rem);
+    line-height: 1.2;
+}
+
 @media (max-width: 767.98px) {
-    .kuvateksti {
-        bottom: 10%; /* Pysyy lähellä alareunaa mutta kuvan sisällä */
+    .poydan-vali {
+        top: 64%;      /* Tarkista mobiilissa, että osuu jalkojen väliin */
+        width: 55%;    /* Säädä kapeammaksi tai leveämmäksi jalkojen välin mukaan */
+        max-width: none;
     }
 
-    .kuvateksti .h1 {
-        font-size: 1.15rem; /* Tarpeeksi pieni, ettei rivitä korkeaksi */
-        line-height: 1.25;
+    .kuvateksti-rivi {
+        font-size: clamp(0.75rem, 3.2vw, 1.1rem);
+        line-height: 1.15;
     }
 }
