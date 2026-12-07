@@ -140,3 +140,19 @@ main {
 .navbar-expand-lg bg-body-tertiary {
   background-color: black !important;
 }
+/* Oletus (esim. työpöytä) */
+.kuvateksti {
+    top: 66%;
+}
+
+/* Puhelin ja kapeat näytöt */
+@media (max-width: 767.98px) {
+    .kuvateksti {
+        top: 78%; /* Siirtää tekstiä alemmas kuvassa */
+    }
+
+    .kuvateksti .h1 {
+        font-size: 1.35rem; /* Pienentää tekstiä, ettei se vie liikaa tilaa tai rivitä liikaa */
+        margin-bottom: 0.25rem;
+    }
+}
