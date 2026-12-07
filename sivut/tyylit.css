@@ -10,11 +10,7 @@
   margin: 0;
   padding: 0;
 }
-p {
-    text-align: justify;
-    hyphens: auto;
-    overflow-wrap: break-word;
-}
+
 
 /* Joustava tekstikoko ja pehmeä skrollaus */
 html {
