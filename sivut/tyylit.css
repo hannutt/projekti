@@ -157,7 +157,7 @@ main {
 
 @media (max-width: 767.98px) {
     .poydan-vali {
-        top: 64%;      /* Tarkista mobiilissa, että osuu jalkojen väliin */
+        top: 62%;      /* Tarkista mobiilissa, että osuu jalkojen väliin */
         width: 55%;    /* Säädä kapeammaksi tai leveämmäksi jalkojen välin mukaan */
         max-width: none;
     }
